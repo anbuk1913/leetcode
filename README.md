@@ -15,6 +15,7 @@
 | [1700-minimum-time-to-make-rope-colorful](https://github.com/anbuk1913/leetcode/tree/master/1700-minimum-time-to-make-rope-colorful) |
 | [1881-maximum-value-after-insertion](https://github.com/anbuk1913/leetcode/tree/master/1881-maximum-value-after-insertion) |
 | [3019-furthest-point-from-origin](https://github.com/anbuk1913/leetcode/tree/master/3019-furthest-point-from-origin) |
+| [3498-reverse-degree-of-a-string](https://github.com/anbuk1913/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 ## Array
 |  |
 | ------- |
@@ -48,6 +49,7 @@
 | ------- |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/anbuk1913/leetcode/tree/master/1545-find-kth-bit-in-nth-binary-string) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/anbuk1913/leetcode/tree/master/2274-keep-multiplying-found-values-by-two) |
+| [3498-reverse-degree-of-a-string](https://github.com/anbuk1913/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 ## Counting
 |  |
 | ------- |
